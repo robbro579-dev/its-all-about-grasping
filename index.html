@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Grasping Literature · Annotated Bibliography</title>
+  <meta name="description" content="268 de-duplicated, linked and annotated works on robotic grasping, arranged across six eras from 1927 to 2026.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the bibliography</a>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <svg class="hero-figure" viewBox="0 0 520 480" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="hf-glow" cx="50%" cy="48%" r="52%">
+            <stop offset="0" stop-color="#d8a24a" stop-opacity=".2"/>
+            <stop offset=".5" stop-color="#3f7d76" stop-opacity=".09"/>
+            <stop offset="1" stop-color="#15150f" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="hf-sphere" cx="38%" cy="32%" r="72%">
+            <stop offset="0" stop-color="#f2ecdd" stop-opacity=".09"/>
+            <stop offset=".7" stop-color="#d8a24a" stop-opacity=".03"/>
+            <stop offset="1" stop-color="#d8a24a" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="hf-metal" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f2ecdd" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#d8a24a" stop-opacity=".3"/>
+          </linearGradient>
+          <filter id="hf-soft-glow" x="-80%" y="-80%" width="260%" height="260%">
+            <feGaussianBlur stdDeviation="4"/>
+          </filter>
+        </defs>
+
+        <g fill="none">
+          <circle cx="268" cy="250" r="205" stroke="#f2ecdd" stroke-opacity=".055"/>
+          <circle cx="268" cy="250" r="166" stroke="#f2ecdd" stroke-opacity=".07" stroke-dasharray="2 12"/>
+          <circle class="hero-orbit" cx="268" cy="250" r="205" pathLength="100" stroke="#78b6a6" stroke-opacity=".34" stroke-width="1.3" stroke-dasharray="7 17.5" stroke-linecap="round"/>
+          <path d="M36 250h464M268 18v460" stroke="#f2ecdd" stroke-opacity=".045" stroke-dasharray="1 10"/>
+          <g stroke="#f2ecdd" stroke-opacity=".16" stroke-width="1">
+            <path d="M268 38v12M268 450v12M56 250h12M468 250h12"/>
+            <path d="M117 99l8 8M411 393l8 8M419 99l-8 8M125 393l-8 8" stroke-opacity=".09"/>
+          </g>
+
+          <g fill="#d8a24a">
+            <circle cx="268" cy="45" r="2.2" fill-opacity=".55"/>
+            <circle cx="445" cy="147" r="2.2" fill-opacity=".4"/>
+            <circle cx="445" cy="353" r="2.2" fill-opacity=".4"/>
+            <circle cx="268" cy="455" r="2.2" fill-opacity=".4"/>
+            <circle cx="91" cy="353" r="2.2" fill-opacity=".4"/>
+            <circle cx="91" cy="147" r="2.2" fill-opacity=".4"/>
+          </g>
+
+          <ellipse cx="268" cy="300" rx="190" ry="160" fill="url(#hf-glow)"/>
+          <path d="M126 306h284" stroke="#f2ecdd" stroke-opacity=".06" stroke-dasharray="1 9"/>
+
+          <path d="M268 92v112" stroke="#d8a24a" stroke-opacity=".38" stroke-dasharray="3 7"/>
+          <path d="m262 196 6 9 6-9" stroke="#d8a24a" stroke-opacity=".55"/>
+          <text class="hf-note" x="268" y="84" text-anchor="middle">GRASP</text>
+
+          <g>
+            <path d="M244 16V6h48v10" stroke="#f2ecdd" stroke-opacity=".3"/>
+            <rect x="212" y="16" width="112" height="46" rx="10" fill="#f2ecdd" fill-opacity=".025" stroke="url(#hf-metal)" stroke-opacity=".55" stroke-width="1.2"/>
+            <path d="M212 37h112" stroke="#f2ecdd" stroke-opacity=".16"/>
+            <circle cx="238" cy="49" r="3.2" stroke="#f2ecdd" stroke-opacity=".34"/>
+            <circle cx="298" cy="49" r="3.2" stroke="#f2ecdd" stroke-opacity=".34"/>
+          </g>
+
+          <g stroke-linecap="round" stroke-linejoin="round">
+            <path d="M240 56 198 128v98q0 24 12 44v30" stroke="#f2ecdd" stroke-opacity=".075" stroke-width="13"/>
+            <path d="M296 56 338 128v98q0 24-12 44v30" stroke="#f2ecdd" stroke-opacity=".075" stroke-width="13"/>
+            <path d="M240 56 198 128v98q0 24 12 44v30" stroke="url(#hf-metal)" stroke-width="1.5" stroke-opacity=".8"/>
+            <path d="M296 56 338 128v98q0 24-12 44v30" stroke="url(#hf-metal)" stroke-width="1.5" stroke-opacity=".8"/>
+            <path d="M240 56 208 122v102q0 18 8 32v34" stroke="#f2ecdd" stroke-opacity=".12" stroke-dasharray="1 6"/>
+            <path d="M296 56 328 122v102q0 18-8 32v34" stroke="#f2ecdd" stroke-opacity=".12" stroke-dasharray="1 6"/>
+            <circle cx="198" cy="128" r="5.5" stroke="#f2ecdd" stroke-opacity=".38"/>
+            <circle cx="198" cy="128" r="1.8" fill="#d8a24a" stroke="none" fill-opacity=".8"/>
+            <circle cx="198" cy="226" r="4" stroke="#f2ecdd" stroke-opacity=".28"/>
+            <circle cx="338" cy="128" r="5.5" stroke="#f2ecdd" stroke-opacity=".38"/>
+            <circle cx="338" cy="128" r="1.8" fill="#d8a24a" stroke="none" fill-opacity=".8"/>
+            <circle cx="338" cy="226" r="4" stroke="#f2ecdd" stroke-opacity=".28"/>
+          </g>
+
+          <rect x="204" y="282" width="10" height="34" rx="5" fill="#d8a24a" fill-opacity=".3" stroke="#d8a24a" stroke-opacity=".65"/>
+          <rect x="322" y="282" width="10" height="34" rx="5" fill="#d8a24a" fill-opacity=".3" stroke="#d8a24a" stroke-opacity=".65"/>
+
+          <circle cx="268" cy="306" r="58" fill="url(#hf-sphere)" stroke="#f2ecdd" stroke-opacity=".34"/>
+          <g stroke="#f2ecdd" stroke-opacity=".12">
+            <ellipse cx="268" cy="306" rx="58" ry="22"/>
+            <ellipse cx="268" cy="306" rx="22" ry="58"/>
+            <ellipse cx="268" cy="306" rx="22" ry="58" transform="rotate(58 268 306)"/>
+            <ellipse cx="268" cy="306" rx="22" ry="58" transform="rotate(-58 268 306)"/>
+          </g>
+          <circle cx="268" cy="306" r="74" stroke="#f2ecdd" stroke-opacity=".16" stroke-dasharray="2 9"/>
+          <path d="M210 306a58 58 0 0 1 24-47" stroke="#f2ecdd" stroke-opacity=".32"/>
+
+          <g stroke="#78b6a6" stroke-opacity=".28" stroke-dasharray="2 5">
+            <path d="M210 306 249 281M210 306l39 25M326 306l-39-25M326 306l-39 25"/>
+            <path d="M249 281a48 48 0 0 1 0 50M287 281a48 48 0 0 0 0 50"/>
+          </g>
+
+          <g stroke="#d8a24a" stroke-opacity=".62" stroke-width="1.2" stroke-linecap="round">
+            <path d="M218 306h28M239 301l7 5-7 5"/>
+            <path d="M318 306h-28M297 301l-7 5 7 5"/>
+          </g>
+
+          <path d="M268 370v28" stroke="#f2ecdd" stroke-opacity=".22" stroke-dasharray="2 5"/>
+          <path d="m262 391 6 8 6-8" stroke="#f2ecdd" stroke-opacity=".28"/>
+
+          <g class="hf-contact">
+            <circle cx="210" cy="306" r="8" fill="#d8a24a" fill-opacity=".16" filter="url(#hf-soft-glow)"/>
+            <circle cx="210" cy="306" r="2.4" fill="#e8c47e"/>
+            <path d="M203 306h14M210 299v14" stroke="#e8c47e" stroke-opacity=".9" stroke-width="1.2"/>
+          </g>
+          <g class="hf-contact hf-contact-right">
+            <circle cx="326" cy="306" r="8" fill="#d8a24a" fill-opacity=".16" filter="url(#hf-soft-glow)"/>
+            <circle cx="326" cy="306" r="2.4" fill="#e8c47e"/>
+            <path d="M319 306h14M326 299v14" stroke="#e8c47e" stroke-opacity=".9" stroke-width="1.2"/>
+          </g>
+
+          <text class="hf-note" x="232" y="298" text-anchor="middle">N</text>
+          <text class="hf-note" x="304" y="298" text-anchor="middle">N</text>
+          <text class="hf-note" x="278" y="390">W</text>
+          <text class="hf-caption" x="268" y="432" text-anchor="middle">SIX ERAS · 1927—2026</text>
+        </g>
+      </svg>
+
+      <p class="kicker"><span class="dot" aria-hidden="true"></span> Combined annotated bibliography · 2026</p>
+      <h1>The Grasping<br><em>Literature</em></h1>
+      <p class="lede">From analytical precision to safe generative adaptability</p>
+      <p class="intro">A de-duplicated, linked and annotated companion to two source documents on safety-critical robotic arm grasping. Entries run chronologically across six eras. Click a card once to read its abstract; click it again for the full record.</p>
+
+      <dl class="stats" aria-label="Bibliography statistics">
+        <div><dt>Unique works</dt><dd id="stat-works">268</dd></div>
+        <div><dt>Eras</dt><dd id="stat-eras">6</dd></div>
+        <div><dt>Publication span</dt><dd id="stat-span">1927–2026</dd></div>
+        <div><dt>With abstracts</dt><dd id="stat-abstracts">—</dd></div>
+        <div><dt>With citation data</dt><dd id="stat-citations">—</dd></div>
+      </dl>
+
+      <div class="era-timeline" id="era-timeline" aria-label="Era timeline"></div>
+    </div>
+  </header>
+
+  <nav class="erabar" id="erabar" aria-label="Era navigation">
+    <a class="brand" href="#top" aria-label="Back to the top">
+      <span class="brand-mark" aria-hidden="true">GL</span>
+      <span class="brand-text">The Grasping Literature</span>
+    </a>
+    <div class="era-links" id="era-links"></div>
+    <div class="nav-tools">
+      <label class="search" for="search">
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="search" type="search" placeholder="Search 268 works…" autocomplete="off" spellcheck="false" aria-label="Search the bibliography">
+        <button id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+      </label>
+
+      <div class="filters" id="filters">
+        <button class="filters-toggle" id="filters-toggle" type="button" aria-expanded="false" aria-controls="filters-panel" aria-haspopup="dialog" aria-label="Filter the bibliography" title="Filter the bibliography">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16l-6.2 7.1V18l-3.6 1.6v-7.5L4 5Z"/></svg>
+          <span class="filters-badge" id="filters-badge" hidden>0</span>
+        </button>
+
+        <div class="filters-panel" id="filters-panel" role="dialog" aria-modal="false" aria-labelledby="filters-title" hidden>
+          <div class="filters-head">
+            <div>
+              <p class="filters-kicker">Narrow the shelf</p>
+              <h2 id="filters-title">Filters</h2>
+            </div>
+            <button class="filters-close" id="filters-close" type="button" aria-label="Close filters">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+            </button>
+          </div>
+
+          <div class="filters-body">
+            <section class="filter-field">
+              <div class="filter-row">
+                <label class="filter-label" for="filter-similarity">Grasp similarity</label>
+                <output class="filter-value" id="filter-similarity-value" for="filter-similarity">Any</output>
+              </div>
+              <input class="filter-range" id="filter-similarity" type="range" min="0" max="100" step="5" value="0" aria-describedby="filter-similarity-help">
+              <div class="filter-scale" aria-hidden="true"><span>0</span><span>100</span></div>
+              <p class="filter-help" id="filter-similarity-help">0 = any similarity. Tier cutoffs: Adjacent 25+, Related 40+, Strong 60+, Direct 85+.</p>
+            </section>
+
+            <section class="filter-field">
+              <label class="filter-label" for="filter-citations">Minimum citations</label>
+              <select class="filter-select" id="filter-citations">
+                <option value="">Any citation count</option>
+                <option value="1">≥ 1</option>
+                <option value="10">≥ 10</option>
+                <option value="50">≥ 50</option>
+                <option value="100">≥ 100</option>
+                <option value="500">≥ 500</option>
+                <option value="1000">≥ 1,000</option>
+                <option value="5000">≥ 5,000</option>
+                <option value="unindexed">Not indexed</option>
+              </select>
+            </section>
+
+            <section class="filter-field">
+              <span class="filter-label" id="filter-work-label">Work type</span>
+              <div class="filter-chips" role="group" aria-labelledby="filter-work-label">
+                <button class="filter-chip type-original" type="button" data-filter="work" data-value="Original Work" aria-pressed="false">Original work</button>
+                <button class="filter-chip type-survey" type="button" data-filter="work" data-value="Survey / Review" aria-pressed="false">Survey / Review</button>
+                <button class="filter-chip type-book" type="button" data-filter="work" data-value="Book / Reference" aria-pressed="false">Book / Reference</button>
+                <button class="filter-chip type-standard" type="button" data-filter="work" data-value="Standard / Reference" aria-pressed="false">Standard / Reference</button>
+              </div>
+            </section>
+
+            <section class="filter-field">
+              <span class="filter-label" id="filter-venue-label">Venue type</span>
+              <div class="filter-chips" role="group" aria-labelledby="filter-venue-label">
+                <button class="filter-chip" type="button" data-filter="venue" data-value="Journal" aria-pressed="false">Journal</button>
+                <button class="filter-chip" type="button" data-filter="venue" data-value="Conference" aria-pressed="false">Conference</button>
+                <button class="filter-chip" type="button" data-filter="venue" data-value="Preprint" aria-pressed="false">Preprint</button>
+                <button class="filter-chip" type="button" data-filter="venue" data-value="Book" aria-pressed="false">Book</button>
+                <button class="filter-chip" type="button" data-filter="venue" data-value="Standard" aria-pressed="false">Standard</button>
+                <button class="filter-chip" id="filter-venue-other" type="button" data-filter="venue" data-value="Other" aria-pressed="false" hidden>Other</button>
+              </div>
+              <p class="filter-help">Venue type is inferred from the publication venue. Select several to include all of them.</p>
+            </section>
+          </div>
+
+          <div class="filters-foot">
+            <span class="filters-result" id="filters-result">268 works</span>
+            <div class="filters-actions">
+              <button class="filters-reset" id="filters-reset" type="button" disabled>Reset</button>
+              <button class="filters-done" id="filters-done" type="button">Done</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <span class="result-count" id="result-count"></span>
+    </div>
+  </nav>
+  <span class="sr-only" id="filter-announcer" aria-live="polite"></span>
+
+  <main id="main">
+    <div class="legend-strip">
+      <div class="legend-group">
+        <span class="legend-title">Work type</span>
+        <span class="badge type-original">Original work</span>
+        <span class="badge type-survey">Survey / Review</span>
+        <span class="badge type-book">Book / Reference</span>
+        <span class="badge type-standard">Standard / Reference</span>
+      </div>
+      <div class="legend-group">
+        <span class="legend-title">Grasp relevance</span>
+        <span class="rel-pill rel-direct"><i aria-hidden="true"></i>Direct</span>
+        <span class="rel-pill rel-strong"><i aria-hidden="true"></i>Strong</span>
+        <span class="rel-pill rel-related"><i aria-hidden="true"></i>Related</span>
+        <span class="rel-pill rel-adjacent"><i aria-hidden="true"></i>Adjacent</span>
+        <span class="rel-pill rel-background"><i aria-hidden="true"></i>Background</span>
+      </div>
+      <p class="legend-note">Citation counts come from OpenAlex, Crossref and Semantic Scholar. Grasp relevance is an editorial estimate of how directly each work addresses robotic grasping — not a bibliometric measure. Use the funnel button in the navigation to filter by similarity, citations, work type and venue.</p>
+    </div>
+
+    <details class="about">
+      <summary>
+        <span class="about-kicker">Reading this list</span>
+        <span class="about-title">Method, caveats and sources</span>
+        <span class="about-toggle" aria-hidden="true"></span>
+      </summary>
+      <div class="about-grid">
+        <div>
+          <h3>A single, verified shelf</h3>
+          <p>The two source documents overlap heavily but describe the same works in different styles. Records were normalised, matched by title, checked by hand and reduced to one entry per work: 358 reference entries become 268 distinct papers.</p>
+        </div>
+        <div>
+          <h3>Method and caveats</h3>
+          <p>Deduplication used normalised title matching followed by a manual pass. Cross-source matches appear as B# / R# (B = build_v2_main.pdf, R = robotic-grasping-review.pdf). The one-line summaries are editorial; the expandable abstracts are drawn from external metadata.</p>
+        </div>
+        <div>
+          <h3>How entries are arranged</h3>
+          <p>Six eras, each in chronological order: foundations (1927–1999), analysis and early data-driven grasping (2000–2014), deep grasping (2015–2017), touch and scale (2018–2020), generative and embodied systems (2021–2023), and foundation models plus safety (2024–2026).</p>
+        </div>
+        <div>
+          <h3>Links and live metadata</h3>
+          <p>Links prefer arXiv, then DOI, then publisher pages; ten records without a stable identifier fall back to an exact-title Google Scholar lookup. Citation counts and abstracts were refreshed in December 2026 from OpenAlex, Crossref and Semantic Scholar.</p>
+        </div>
+      </div>
+    </details>
+
+    <div id="bibliography"></div>
+
+    <p class="no-results" id="no-results" hidden>No works match the current search and filters. <button class="no-results-reset" id="no-results-reset" type="button">Clear search and filters</button></p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">GL</span>
+        <div>
+          <strong>The Grasping Literature</strong>
+          <span>268 unique works · 1927–2026</span>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>Compiled from <em>build_v2_main.pdf</em> (178 entries) and <em>robotic-grasping-review.pdf</em> (180 entries). <a href="robotic_grasping_annotated_references.pdf" target="_blank" rel="noopener">Download the source PDF</a>.</p>
+        <p class="fine">Editorial summaries are not author abstracts. Citation counts and abstracts come from OpenAlex, Crossref and Semantic Scholar (December 2026) and may lag the published record. Grasp relevance and work-type labels are editorial estimates.</p>
+      </div>
+      <a class="footer-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="scrim" id="scrim" hidden></div>
+
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-top">
+      <span class="drawer-kicker" id="drawer-kicker"></span>
+      <button class="drawer-close" id="drawer-close" type="button" aria-label="Close details">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <div class="drawer-scroll" id="drawer-scroll">
+      <h2 id="drawer-title"></h2>
+      <p class="drawer-authors" id="drawer-authors"></p>
+      <dl class="detail-grid" id="drawer-meta"></dl>
+      <div class="meter">
+        <div class="meter-head"><span>Grasp relevance</span><strong id="drawer-rel"></strong></div>
+        <div class="meter-track"><i id="drawer-rel-bar"></i></div>
+        <p class="meter-note">Editorial estimate of topical proximity to robotic grasping.</p>
+      </div>
+      <section class="drawer-section">
+        <h3>Abstract</h3>
+        <p id="drawer-abstract"></p>
+        <p class="source-note" id="drawer-abs-source"></p>
+      </section>
+      <section class="drawer-section">
+        <h3>Editorial note</h3>
+        <p id="drawer-summary"></p>
+      </section>
+      <a class="drawer-link" id="drawer-link" target="_blank" rel="noopener noreferrer"></a>
+      <p class="drawer-refs" id="drawer-refs"></p>
+    </div>
+  </aside>
+
+  <noscript><p class="noscript">This bibliography needs JavaScript to render the 268 works. The underlying data is available in <a href="papers.json">papers.json</a>.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
